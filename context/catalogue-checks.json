@@ -1,0 +1,130 @@
+{
+  "catalogue_checked_on": "2026-12-01",
+  "note": "Nearest dated records for this marker in the listed sources. Instrument checks cover one minute before through 450 seconds after the marker. Solar geometry uses the landing sites and geometric horizon.",
+  "nearest_catalogue_spans": [
+    {
+      "query_UTC": "1971-03-23T12:44:20.226000+00:00",
+      "catalogue": "Weber",
+      "distance_to_span_s": "7659.774",
+      "span_start_UTC": "1971-03-23T14:52:00+00:00",
+      "span_end_UTC": "1971-03-23T15:10:00+00:00",
+      "entry": "unclassified"
+    },
+    {
+      "query_UTC": "1971-03-23T12:44:20.226000+00:00",
+      "catalogue": "Other dated PDS tables",
+      "distance_to_span_s": "2139394.774",
+      "span_start_UTC": "1971-04-17T07:00:55+00:00",
+      "span_end_UTC": "1971-04-17T07:00:55+00:00",
+      "entry": "nakamura_1979_sm_locations"
+    },
+    {
+      "query_UTC": "1971-03-23T12:44:20.226000+00:00",
+      "catalogue": "Nunn compilation",
+      "distance_to_span_s": "1105580.226",
+      "span_start_UTC": "1971-03-10T17:38:00+00:00",
+      "span_end_UTC": "1971-03-10T17:38:00+00:00",
+      "entry": "AW3"
+    },
+    {
+      "query_UTC": "1971-03-23T12:44:20.226000+00:00",
+      "catalogue": "Nakamura 1008c starts",
+      "distance_to_span_s": "7659.774",
+      "span_start_UTC": "1971-03-23T14:52:00+00:00",
+      "span_end_UTC": "1971-03-23T14:52:00+00:00",
+      "entry": ""
+    },
+    {
+      "query_UTC": "1971-03-23T12:44:20.226000+00:00",
+      "catalogue": "Onodera",
+      "distance_to_span_s": "1479.774",
+      "span_start_UTC": "1971-03-23T13:09:00+00:00",
+      "span_end_UTC": "1971-03-23T13:48:00+00:00",
+      "entry": "S14 ID 102 type 2; minute interval"
+    },
+    {
+      "query_UTC": "1971-03-23T12:44:20.226000+00:00",
+      "catalogue": "Shi 2025",
+      "distance_to_span_s": "791499.774",
+      "span_start_UTC": "1971-04-01T16:36:00+00:00",
+      "span_end_UTC": "1971-04-01T16:36:00+00:00",
+      "entry": "A23 S12 Catalogue_BroadFreq_CC0.3_WL700s"
+    },
+    {
+      "query_UTC": "1971-03-23T12:44:20.226000+00:00",
+      "catalogue": "Shi 2026",
+      "distance_to_span_s": "30579.774",
+      "span_start_UTC": "1971-03-23T21:14:00+00:00",
+      "span_end_UTC": "1971-03-23T21:14:00+00:00",
+      "entry": "A1 S12 matched filter"
+    }
+  ],
+  "instrument_window": [
+    {
+      "station": "12",
+      "type": "glitch",
+      "day_count": 56,
+      "overlaps": [],
+      "nearest_within_three_dates": [
+        "1971-03-23T12:38:30.490566",
+        "1971-03-23T12:38:55.547170",
+        "ACC-Step-Up_MH2"
+      ]
+    },
+    {
+      "station": "14",
+      "type": "glitch",
+      "day_count": 57,
+      "overlaps": [],
+      "nearest_within_three_dates": [
+        "1971-03-23T12:59:58.188679",
+        "1971-03-23T13:00:28.377358",
+        "ACC-Step-Up_MH1"
+      ]
+    },
+    {
+      "station": "12",
+      "type": "command",
+      "day_count": 2,
+      "overlaps": [],
+      "nearest_within_three_dates": [
+        "1971-03-23T15:29:12.641000",
+        "1971-03-23T15:29:12.641000",
+        "cmd=4 MAP=1"
+      ]
+    },
+    {
+      "station": "14",
+      "type": "command",
+      "day_count": 4,
+      "overlaps": [],
+      "nearest_within_three_dates": [
+        "1971-03-23T15:29:34.651000",
+        "1971-03-23T15:29:34.651000",
+        "cmd=4 MAP=1"
+      ]
+    }
+  ],
+  "solar_elevations": [
+    {
+      "station": "12",
+      "utc": "1971-Mar-23 12:44:20.000",
+      "solar_azimuth_deg": "269.624054",
+      "solar_elevation_deg": "-25.918035"
+    },
+    {
+      "station": "14",
+      "utc": "1971-Mar-23 12:44:20.000",
+      "solar_azimuth_deg": "268.886347",
+      "solar_elevation_deg": "-31.849328"
+    }
+  ],
+  "sources": {
+    "Weber_and_dated_PDS": "https://pds-geosciences.wustl.edu/missions/apollo/seismic_event_catalog.htm",
+    "Nunn": "https://zenodo.org/records/7787610",
+    "Onodera": "https://zenodo.org/records/8373651",
+    "Shi_station_event_workbook": "https://zenodo.org/records/22113858",
+    "Liu_Xiao_Li_glitches_and_calibrations": "https://doi.org/10.5281/zenodo.15715187",
+    "JPL_Horizons": "https://ssd.jpl.nasa.gov/horizons/"
+  }
+}

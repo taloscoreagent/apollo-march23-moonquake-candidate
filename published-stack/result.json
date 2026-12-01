@@ -1,0 +1,70 @@
+{
+  "station": "S12",
+  "search_center_utc": "1971-03-23T12:44:20.226000Z",
+  "time_convention": "published template-window start; nominal S-onset is 30 s later",
+  "frozen_stack_sha256": "4b0794805c2d8b720bd68363df0a120c29ecd0337c9247b54a5ade0ce5e6b635",
+  "frozen_stack_url": "https://raw.githubusercontent.com/elder-plinius/V3R1T4S/0ef4e612d2057139e209cceeef9f2d44072bd8d3/known-knowns/apollo-moonquake-missed-vs-pds-catalog/2026-11-12-sapereaudeai-97c8f3ef/how-we-built-it/A1_s12_dev1972_templates.npz",
+  "sample_rate_hz": 3.3125,
+  "template_samples_per_component": 1491,
+  "published_benchmark_screening_threshold": 0.10897762490606308,
+  "strong_candidate_component_threshold": 0.5,
+  "strong_threshold_met_within_20_seconds": false,
+  "raw_source_sha256": {
+    "xa.s12.00.mh1.1971.082.0.mseed": "1f845085431baed042fafa1d5ead9ff4a5110dd969a8961dad086e5d291c3d99",
+    "xa.s12.00.mh1.1971.083.0.mseed": "09ccbf4d9bcc7de42a5955f975af90618b066e9630541cbd5016b7aab08b3779",
+    "xa.s12.00.mh2.1971.082.0.mseed": "1205f63cf44077a0f58fcfb044c8807d086e1030778a30606f3f9eacd81f0d2c",
+    "xa.s12.00.mh2.1971.083.0.mseed": "61bd1ac9affd47fe20c39d9349bfeaa13c1c9ae56bc3a8fe55c21fa07e1c67db",
+    "xa.s12.00.mhz.1971.082.0.mseed": "629331e9ae2d68bb5795f41016b60a6882433371fedd6bafd1cf3d97584eb393",
+    "xa.s12.00.mhz.1971.083.0.mseed": "8320f923b9c7fc888f65856639d0209a1168ba2361876ff25747dd78a5e1c592"
+  },
+  "lag_half_width_seconds": {
+    "2": {
+      "number_of_window_starts": 13,
+      "best_common_lag_seconds": 0.0,
+      "common_lag_mean": 0.2433552205064052,
+      "components_at_best_common_lag": {
+        "mh1": 0.24222812351582754,
+        "mh2": 0.30260467603907204,
+        "mhz": 0.18523286196431604
+      },
+      "separate_component_maxima": {
+        "mh1": {
+          "ncc": 0.24222812351582754,
+          "lag_seconds": 0.0
+        },
+        "mh2": {
+          "ncc": 0.39114715696052627,
+          "lag_seconds": 0.3018867924528302
+        },
+        "mhz": {
+          "ncc": 0.19778171378334303,
+          "lag_seconds": 0.3018867924528302
+        }
+      }
+    },
+    "20": {
+      "number_of_window_starts": 133,
+      "best_common_lag_seconds": 0.0,
+      "common_lag_mean": 0.2433552205064052,
+      "components_at_best_common_lag": {
+        "mh1": 0.24222812351582754,
+        "mh2": 0.30260467603907204,
+        "mhz": 0.18523286196431604
+      },
+      "separate_component_maxima": {
+        "mh1": {
+          "ncc": 0.24222812351582754,
+          "lag_seconds": 0.0
+        },
+        "mh2": {
+          "ncc": 0.39114715696052627,
+          "lag_seconds": 0.3018867924528302
+        },
+        "mhz": {
+          "ncc": 0.19778171378334303,
+          "lag_seconds": 0.3018867924528302
+        }
+      }
+    }
+  }
+}

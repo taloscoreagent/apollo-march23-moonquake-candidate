@@ -1,0 +1,40 @@
+{
+  "stations": {
+    "s12": {
+      "window_utc": "1971-03-23T12:44:18.255379+00:00",
+      "mean": 0.36537774270242845,
+      "components": {
+        "mh1": 0.2773799603115319,
+        "mh2": 0.4244823686980265,
+        "mhz": 0.3942708990977268
+      },
+      "sample_index": 303827,
+      "anchor_offset_s": 0.0,
+      "best_component": 0.4244823686980265
+    },
+    "s14": {
+      "window_utc": "1971-03-23T12:44:19.133079+00:00",
+      "mean": 0.33443965832034683,
+      "components": {
+        "mh1": 0.3168705415708956,
+        "mh2": 0.39621824274412876,
+        "mhz": 0.29023019064601596
+      },
+      "sample_index": 303828,
+      "anchor_offset_s": 0.1509433962264151,
+      "best_component": 0.39621824274412876
+    }
+  },
+  "residual_s": 0.1509433962264151,
+  "network_min": 0.33443965832034683,
+  "reference_clock_adjustments_s": [
+    -2.423865876175114,
+    -1.6971091823870665
+  ],
+  "heldout_median_residual_s": 0.0,
+  "heldout_calibration_count": 6,
+  "deviation_from_heldout_s": 0.1509433962264151,
+  "within_2s": true,
+  "station_mean_gate": false,
+  "single_component_gate": false
+}

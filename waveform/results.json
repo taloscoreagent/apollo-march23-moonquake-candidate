@@ -1,0 +1,276 @@
+{
+  "s12": {
+    "quality": {
+      "mh1": {
+        "live_fraction": 1.0,
+        "rail_count": 0,
+        "longest_identical_run_s": 23.849056603773583,
+        "isolated_steps": 0
+      },
+      "mh2": {
+        "live_fraction": 1.0,
+        "rail_count": 0,
+        "longest_identical_run_s": 4.679245283018868,
+        "isolated_steps": 0
+      },
+      "mhz": {
+        "live_fraction": 1.0,
+        "rail_count": 0,
+        "longest_identical_run_s": 19.471698113207548,
+        "isolated_steps": 0
+      }
+    },
+    "energy": {
+      "eligible_120s_background_blocks": 139,
+      "early_to_late": [
+        {
+          "offset_from_nominal_s": 0,
+          "component_energy_ratio": [
+            0.2051668750632949,
+            1.3950273855916406,
+            0.7654207445839333
+          ],
+          "mean_ratio": 0.788538335079623,
+          "fraction_background_at_least": 0.7266187050359713
+        },
+        {
+          "offset_from_nominal_s": 120,
+          "component_energy_ratio": [
+            0.1784155265816328,
+            1.6064784955435965,
+            1.387353160635126
+          ],
+          "mean_ratio": 1.057415727586785,
+          "fraction_background_at_least": 0.4748201438848921
+        },
+        {
+          "offset_from_nominal_s": 240,
+          "component_energy_ratio": [
+            0.5733983678353292,
+            1.4539643042973527,
+            1.175952779276023
+          ],
+          "mean_ratio": 1.067771817136235,
+          "fraction_background_at_least": 0.45323741007194246
+        }
+      ],
+      "eligible_10s_background_blocks": 1674,
+      "onset_s_relative_to_nominal": {
+        "0.9": null,
+        "0.95": null,
+        "0.99": null
+      }
+    },
+    "strongest_early_band_hz": [
+      0.4,
+      0.45
+    ],
+    "band_energy_fraction": 0.2494947151046816,
+    "principal_energy_axis": {
+      "leading_variance_fractions_early_late_pre": [
+        0.6531126009527782,
+        0.5740505543287217,
+        0.41685514547390123
+      ],
+      "early_vs_late_deg": 6.4073831459315445,
+      "early_vs_pre_deg": 88.61584875190081
+    },
+    "reference_matches": {
+      "feb": {
+        "lag_s": 0.0,
+        "broad_mean": 0.2941666364441236,
+        "broad_channels": [
+          0.22681397058206448,
+          0.4128974450774281,
+          0.2427884936728783
+        ],
+        "valid_paired_fraction_per_channel": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean_on_paired_live_samples": 0.29416663644412355,
+        "fixed_lag_band_means": {
+          "0.25-0.45": 0.3601401686667451,
+          "0.45-0.70": 0.3501371646638424,
+          "0.70-1.00": 0.3037156360214321
+        },
+        "mean_after_notch": 0.29225663926742435,
+        "time_thirds_mean": [
+          0.2772295964152148,
+          0.33857360193999475,
+          0.2585637535721898
+        ],
+        "reversed_template_best": 0.06657916572363383,
+        "other_station_template_best": 0.045798228669172845,
+        "early_motion_axis_angle_deg": 24.788956530503782
+      },
+      "june": {
+        "lag_s": 0.3018867924528302,
+        "broad_mean": 0.28293889750648255,
+        "broad_channels": [
+          0.2145391423247859,
+          0.3938803915520699,
+          0.2403971586425918
+        ],
+        "valid_paired_fraction_per_channel": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "mean_on_paired_live_samples": 0.28293889750648255,
+        "fixed_lag_band_means": {
+          "0.25-0.45": 0.27541719187799285,
+          "0.45-0.70": 0.34487193625323914,
+          "0.70-1.00": 0.30239039613939606
+        },
+        "mean_after_notch": 0.27890119433157207,
+        "time_thirds_mean": [
+          0.26933763012124295,
+          0.31133203739390247,
+          0.2551736118533963
+        ],
+        "reversed_template_best": 0.06719497019395386,
+        "other_station_template_best": 0.05247034162003968,
+        "early_motion_axis_angle_deg": 28.212662082426252
+      }
+    }
+  },
+  "s14": {
+    "quality": {
+      "mh1": {
+        "live_fraction": 0.9996645420999665,
+        "rail_count": 0,
+        "longest_identical_run_s": 7.09433962264151,
+        "isolated_steps": 0
+      },
+      "mh2": {
+        "live_fraction": 1.0,
+        "rail_count": 0,
+        "longest_identical_run_s": 7.09433962264151,
+        "isolated_steps": 0
+      },
+      "mhz": {
+        "live_fraction": 1.0,
+        "rail_count": 0,
+        "longest_identical_run_s": 35.62264150943396,
+        "isolated_steps": 0
+      }
+    },
+    "energy": {
+      "eligible_120s_background_blocks": 137,
+      "early_to_late": [
+        {
+          "offset_from_nominal_s": 0,
+          "component_energy_ratio": [
+            1.064470604603344,
+            2.882984894306136,
+            0.3544584419594819
+          ],
+          "mean_ratio": 1.433971313622987,
+          "fraction_background_at_least": 0.051094890510948905
+        },
+        {
+          "offset_from_nominal_s": 120,
+          "component_energy_ratio": [
+            1.098608378812125,
+            2.226375109137113,
+            0.29748056194092615
+          ],
+          "mean_ratio": 1.2074880166300546,
+          "fraction_background_at_least": 0.1386861313868613
+        },
+        {
+          "offset_from_nominal_s": 240,
+          "component_energy_ratio": [
+            1.0310463794329694,
+            1.0660566455754956,
+            0.3663944547840317
+          ],
+          "mean_ratio": 0.821165826597499,
+          "fraction_background_at_least": 0.8832116788321168
+        }
+      ],
+      "eligible_10s_background_blocks": 1667,
+      "onset_s_relative_to_nominal": {
+        "0.9": null,
+        "0.95": null,
+        "0.99": null
+      }
+    },
+    "strongest_early_band_hz": [
+      0.8,
+      0.8500000000000001
+    ],
+    "band_energy_fraction": 0.148504338900412,
+    "principal_energy_axis": {
+      "leading_variance_fractions_early_late_pre": [
+        0.7102416781736068,
+        0.6466063784577598,
+        0.48874566814581005
+      ],
+      "early_vs_late_deg": 14.024337162019883,
+      "early_vs_pre_deg": 66.91860905133674
+    },
+    "reference_matches": {
+      "feb": {
+        "lag_s": 2.1132075471698113,
+        "broad_mean": 0.3949638560190176,
+        "broad_channels": [
+          0.5054066241554654,
+          0.47786347936727935,
+          0.2016214645343081
+        ],
+        "valid_paired_fraction_per_channel": [
+          0.9111036564911104,
+          1.0,
+          1.0
+        ],
+        "mean_on_paired_live_samples": 0.3971480421928977,
+        "fixed_lag_band_means": {
+          "0.25-0.45": 0.014737981093543696,
+          "0.45-0.70": 0.3404544027855172,
+          "0.70-1.00": 0.41385449399289853
+        },
+        "mean_after_notch": 0.37046286849889415,
+        "time_thirds_mean": [
+          0.42871983755217014,
+          0.3833575916525682,
+          0.3670225710893534
+        ],
+        "reversed_template_best": 0.06981563701226147,
+        "other_station_template_best": 0.04292975501752402,
+        "early_motion_axis_angle_deg": 13.123599922513684
+      },
+      "june": {
+        "lag_s": 1.0566037735849056,
+        "broad_mean": 0.3316709584168333,
+        "broad_channels": [
+          0.44492947189966486,
+          0.4041735563188649,
+          0.1459098470319702
+        ],
+        "valid_paired_fraction_per_channel": [
+          0.9111036564911104,
+          1.0,
+          1.0
+        ],
+        "mean_on_paired_live_samples": 0.3364820745009414,
+        "fixed_lag_band_means": {
+          "0.25-0.45": 0.0067594180873049615,
+          "0.45-0.70": 0.30035573029910534,
+          "0.70-1.00": 0.4060724026290179
+        },
+        "mean_after_notch": 0.29924407387980256,
+        "time_thirds_mean": [
+          0.3955957892874473,
+          0.30518478166892793,
+          0.27928449400215327
+        ],
+        "reversed_template_best": 0.058410790735511586,
+        "other_station_template_best": 0.05146232579639839,
+        "early_motion_axis_angle_deg": 11.737506056058695
+      }
+    }
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "candidate_utc": "1971-03-23T12:44:20.226000+00:00",
+  "mean_anomaly_deg": 329.2255,
+  "argument_of_latitude_deg": 359.9787,
+  "random_seed": 19710323,
+  "group_counts": {
+    "heldout_A1": 67,
+    "random_year": 12000,
+    "random_March": 12000,
+    "other_unmatched_S12_alerts": 380
+  },
+  "closest_1971_A1_starts": [
+    {
+      "utc": "1971-03-23T21:14:00+00:00",
+      "hours_after_marker": 8.4944
+    },
+    {
+      "utc": "1971-03-22T17:33:00+00:00",
+      "hours_after_marker": -19.189
+    },
+    {
+      "utc": "1971-03-21T16:28:00+00:00",
+      "hours_after_marker": -44.2723
+    }
+  ],
+  "models": {
+    "adjacent_years": {
+      "n_training": 112,
+      "train_years": [
+        1970,
+        1972
+      ],
+      "kernels": {
+        "1_days": {
+          "anomalistic": {
+            "percentile_vs_heldout_A1": 16.42,
+            "percentile_vs_random_year": 69.74,
+            "percentile_vs_random_March": 73.16,
+            "percentile_vs_other_unmatched_S12_alerts": 65.26,
+            "AUC_heldout_vs_random_year": 0.8095
+          },
+          "nodical": {
+            "percentile_vs_heldout_A1": 77.61,
+            "percentile_vs_random_year": 95.76,
+            "percentile_vs_random_March": 96.49,
+            "percentile_vs_other_unmatched_S12_alerts": 97.37,
+            "AUC_heldout_vs_random_year": 0.8247
+          },
+          "combined": {
+            "percentile_vs_heldout_A1": 50.75,
+            "percentile_vs_random_year": 89.92,
+            "percentile_vs_random_March": 95.53,
+            "percentile_vs_other_unmatched_S12_alerts": 87.63,
+            "AUC_heldout_vs_random_year": 0.8419
+          }
+        },
+        "2_days": {
+          "anomalistic": {
+            "percentile_vs_heldout_A1": 25.37,
+            "percentile_vs_random_year": 78.75,
+            "percentile_vs_random_March": 80.67,
+            "percentile_vs_other_unmatched_S12_alerts": 72.37,
+            "AUC_heldout_vs_random_year": 0.8262
+          },
+          "nodical": {
+            "percentile_vs_heldout_A1": 100.0,
+            "percentile_vs_random_year": 99.58,
+            "percentile_vs_random_March": 99.72,
+            "percentile_vs_other_unmatched_S12_alerts": 99.74,
+            "AUC_heldout_vs_random_year": 0.8247
+          },
+          "combined": {
+            "percentile_vs_heldout_A1": 56.72,
+            "percentile_vs_random_year": 91.41,
+            "percentile_vs_random_March": 95.45,
+            "percentile_vs_other_unmatched_S12_alerts": 87.63,
+            "AUC_heldout_vs_random_year": 0.8461
+          }
+        },
+        "4_days": {
+          "anomalistic": {
+            "percentile_vs_heldout_A1": 41.79,
+            "percentile_vs_random_year": 85.84,
+            "percentile_vs_random_March": 87.32,
+            "percentile_vs_other_unmatched_S12_alerts": 82.37,
+            "AUC_heldout_vs_random_year": 0.8394
+          },
+          "nodical": {
+            "percentile_vs_heldout_A1": 91.04,
+            "percentile_vs_random_year": 97.4,
+            "percentile_vs_random_March": 97.32,
+            "percentile_vs_other_unmatched_S12_alerts": 95.26,
+            "AUC_heldout_vs_random_year": 0.8382
+          },
+          "combined": {
+            "percentile_vs_heldout_A1": 68.66,
+            "percentile_vs_random_year": 93.23,
+            "percentile_vs_random_March": 93.97,
+            "percentile_vs_other_unmatched_S12_alerts": 90.53,
+            "AUC_heldout_vs_random_year": 0.8439
+          }
+        }
+      }
+    },
+    "past_only": {
+      "n_training": 65,
+      "train_years": [
+        1969,
+        1970
+      ],
+      "kernels": {
+        "2_days": {
+          "anomalistic": {
+            "percentile_vs_heldout_A1": 86.57,
+            "percentile_vs_random_year": 87.44,
+            "percentile_vs_random_March": 89.38,
+            "percentile_vs_other_unmatched_S12_alerts": 90.0,
+            "AUC_heldout_vs_random_year": 0.6725
+          },
+          "nodical": {
+            "percentile_vs_heldout_A1": 46.27,
+            "percentile_vs_random_year": 83.75,
+            "percentile_vs_random_March": 85.09,
+            "percentile_vs_other_unmatched_S12_alerts": 78.95,
+            "AUC_heldout_vs_random_year": 0.7964
+          },
+          "combined": {
+            "percentile_vs_heldout_A1": 98.51,
+            "percentile_vs_random_year": 98.49,
+            "percentile_vs_random_March": 96.47,
+            "percentile_vs_other_unmatched_S12_alerts": 98.42,
+            "AUC_heldout_vs_random_year": 0.8107
+          }
+        }
+      }
+    },
+    "all_other_years": {
+      "n_training": 376,
+      "train_years": [
+        1969,
+        1970,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977
+      ],
+      "kernels": {
+        "2_days": {
+          "anomalistic": {
+            "percentile_vs_heldout_A1": 67.16,
+            "percentile_vs_random_year": 91.89,
+            "percentile_vs_random_March": 92.32,
+            "percentile_vs_other_unmatched_S12_alerts": 89.47,
+            "AUC_heldout_vs_random_year": 0.7903
+          },
+          "nodical": {
+            "percentile_vs_heldout_A1": 49.25,
+            "percentile_vs_random_year": 86.78,
+            "percentile_vs_random_March": 87.83,
+            "percentile_vs_other_unmatched_S12_alerts": 81.05,
+            "AUC_heldout_vs_random_year": 0.8156
+          },
+          "combined": {
+            "percentile_vs_heldout_A1": 65.67,
+            "percentile_vs_random_year": 91.19,
+            "percentile_vs_random_March": 88.78,
+            "percentile_vs_other_unmatched_S12_alerts": 88.16,
+            "AUC_heldout_vs_random_year": 0.8447
+          }
+        }
+      }
+    }
+  }
+}

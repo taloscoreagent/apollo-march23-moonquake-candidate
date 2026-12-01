@@ -1,0 +1,154 @@
+{
+  "candidate": {
+    "utc": "1971-03-23T12:44:20.226+00:00",
+    "label": "candidate",
+    "category": "candidate",
+    "a1_overlap": false,
+    "February_coverage": 0.586494,
+    "February": 0.336871474981308,
+    "February_offset_s": 0.0,
+    "June_coverage": 0.5863,
+    "June": 0.335575133562088,
+    "June_offset_s": 0.302,
+    "included": false,
+    "score": null,
+    "peak_separation_s": null
+  },
+  "observed_during_available_time": 0.335575133562088,
+  "control_groups": {
+    "A1": {
+      "catalogued": 11,
+      "included": 10,
+      "descriptively_at_or_above_observed": 7,
+      "peak": {
+        "utc": "1971-03-21T16:28:00+00:00",
+        "label": "A1",
+        "category": "A1",
+        "a1_overlap": false,
+        "February_coverage": 1.0,
+        "February": 0.8485532999038696,
+        "February_offset_s": 173.434,
+        "June_coverage": 1.0,
+        "June": 0.7785426136824677,
+        "June_offset_s": 173.585,
+        "included": true,
+        "score": 0.7785426136824677,
+        "peak_separation_s": 0.151
+      },
+      "distinct_labels": [
+        "A1"
+      ]
+    },
+    "other catalogue label": {
+      "catalogued": 12,
+      "included": 9,
+      "descriptively_at_or_above_observed": 0,
+      "peak": {
+        "utc": "1971-03-21T01:48:00+00:00",
+        "label": "C",
+        "category": "other catalogue label",
+        "a1_overlap": false,
+        "February_coverage": 1.0,
+        "February": 0.19596674082900725,
+        "February_offset_s": -6.943,
+        "June_coverage": 1.0,
+        "June": 0.18996998044922478,
+        "June_offset_s": -6.792,
+        "included": true,
+        "score": 0.18996998044922478,
+        "peak_separation_s": 0.151
+      },
+      "distinct_labels": [
+        "C"
+      ]
+    },
+    "other numbered deep source": {
+      "catalogued": 79,
+      "included": 69,
+      "descriptively_at_or_above_observed": 0,
+      "peak": {
+        "utc": "1971-04-04T12:34:00+00:00",
+        "label": "A79",
+        "category": "other numbered deep source",
+        "a1_overlap": false,
+        "February_coverage": 1.0,
+        "February": 0.18915845271499251,
+        "February_offset_s": -17.057,
+        "June_coverage": 1.0,
+        "June": 0.17757386270253742,
+        "June_offset_s": -16.906,
+        "included": true,
+        "score": 0.17757386270253742,
+        "peak_separation_s": 0.151
+      },
+      "distinct_labels": [
+        "A107",
+        "A11",
+        "A14",
+        "A15",
+        "A16",
+        "A18",
+        "A19",
+        "A202",
+        "A204",
+        "A206",
+        "A209",
+        "A21",
+        "A218",
+        "A219",
+        "A22",
+        "A223",
+        "A230",
+        "A234",
+        "A238",
+        "A244",
+        "A257",
+        "A270",
+        "A272",
+        "A325",
+        "A331",
+        "A334",
+        "A336",
+        "A339",
+        "A340",
+        "A344",
+        "A36",
+        "A370",
+        "A5",
+        "A6",
+        "A60",
+        "A65",
+        "A7",
+        "A70",
+        "A74",
+        "A79",
+        "A86",
+        "A9",
+        "A90"
+      ]
+    },
+    "unclassified or suspected": {
+      "catalogued": 39,
+      "included": 35,
+      "descriptively_at_or_above_observed": 0,
+      "peak": {
+        "utc": "1971-03-22T15:50:00+00:00",
+        "label": "",
+        "category": "unclassified or suspected",
+        "a1_overlap": false,
+        "February_coverage": 1.0,
+        "February": 0.09359444092359663,
+        "February_offset_s": 395.019,
+        "June_coverage": 1.0,
+        "June": 0.09502024203538895,
+        "June_offset_s": 395.17,
+        "included": true,
+        "score": 0.09359444092359663,
+        "peak_separation_s": 0.151
+      },
+      "distinct_labels": [
+        ""
+      ]
+    }
+  }
+}
